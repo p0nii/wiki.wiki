@@ -3,7 +3,6 @@
 # Docker
 
 # GitHub
-## Git
 
 # Linux
 
