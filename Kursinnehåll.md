@@ -28,6 +28,19 @@ BIOS står för Basic Input Output System, även kallat systeminställningar.
 
 BIOS är det mest grundläggande programmet som körs i en PC när den startas. Främsta syftet är att starta datorns periferienheter samt konfiguera ett antal kretsar på morderkortet. Detta görs enligt inställningar som lagrats på ett skrivbart batterisäkrat CMOS-minne, vanligen i samband med datorns klocka. 
 
+# WSL
+Windows subsystem för Linux, där användare av windows kan köra utvalda Linuxdistributioner. 
+
+# GUI
+GUI står för graphical user interface, Ett grafiskt användargränssnitt, en metod för att underlätta interaktion mellan människa och dator, typiskt genom bilder och grafiska element. 
+
+# UI
+UI står för user interface, allt som användare aktivt interagerar med när de använder digitala produkter eller tjänster. allt från knappar, sökfält och menyer till hårdvaran man använder. Datorskärmar, pekskärmar, tangentbord. 
+
+
+# CLI
+CLI står för Command Line Interface. Detta är ett gränssnitt där användaren kan interagera med operativsystemet för att utföra vissa uppgifter, inte med ett grafiskt typsnitt utan genom att ange några kommandon. 
+
 
 
 
