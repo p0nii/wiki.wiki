@@ -5,6 +5,7 @@
 - man (manual)
 - mv (move) mv gammaltnamn nyttnamn
 - cat (concatenate files)
+- clear (rensar hela rutan)
 
 
 # bash 
