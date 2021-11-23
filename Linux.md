@@ -1,13 +1,14 @@
 # Linux Kommandon
-- pwd (print working directory)
-- ls (list)
-- cd (change directory)
+- pwd (print working directory) Visar namnet på den katalog där du står.
+- ls (list) Visar alla filer som finns i den nuvarande katalogen.
+- cd (change directory) Ändrar vilken katalog du står i. 
 - man (manual)
-- mv (move) mv gammaltnamn nyttnamn
-- cat (concatenate files)
+- mv (move) mv gammaltnamn nyttnamn, flyttar en fil till en ny filkatalog och/eller byter namn på den.
+- cat (concatenate files) visar en fils innehåll.
 - clear (rensar hela rutan)
 - mkdir (make directory), (skapar en mapp) 
 - sudo (administratörrättigheter) 
+- nano (textredigerare/ anteckningar)
 
 
 # bash 
