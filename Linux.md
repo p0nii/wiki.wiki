@@ -7,6 +7,7 @@
 - cat (concatenate files)
 - clear (rensar hela rutan)
 - mkdir (make directory), (skapar en mapp) 
+- sudo (administratörrättigheter) 
 
 
 # bash 
