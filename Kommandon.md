@@ -29,3 +29,12 @@ Vi kan navigera i bash med piltangenterna.
 - control+e (^E) flyttar markören till slutet av kommandoraden.
 - control+w (^W) suddar ut ordet före markören. 
 - control+c (^C) avslutar ett program.
+
+# Docker
+- docker rmi (remove image) 
+- docker run <image> --> container
+- docker ps , listar containers
+- docker stop <id/namn på container>
+- docker ps -a
+- docker rm <id/namn på container> 
+- docker --help
