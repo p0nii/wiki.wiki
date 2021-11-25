@@ -14,8 +14,8 @@
 - whoami (visar information om användaren)
 - id
 - apt
-- top , visar en lista över Linux processer. 
-- ps
+- top , visar en lista över aktiva processer. (uppdateras)
+- ps , visar alla processer som är igång just nu.
 - kill , dödar en process.
 - cp , kopierar fil eller katalog
 - echo , Skriver ut (ekot) en sträng av text i terminalfönstret.
