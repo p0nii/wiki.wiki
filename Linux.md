@@ -3,12 +3,21 @@
 - ls (list) Visar alla filer som finns i den nuvarande katalogen.
 - cd (change directory) Ändrar vilken katalog du står i. 
 - man (manual)
+- rm (ta bort filer)
 - mv (move) mv gammaltnamn nyttnamn, flyttar en fil till en ny filkatalog och/eller byter namn på den.
 - cat (concatenate files) visar en fils innehåll.
 - clear (rensar hela rutan)
 - mkdir (make directory), (skapar en mapp) 
 - sudo (administratörrättigheter) 
 - nano (textredigerare/ anteckningar)
+- which
+- whoami
+- id
+- apt
+- top , visar en lista över Linux processer. 
+- ps
+- kill , dödar en process.
+- cp , kopierar fil eller katalog
 
 
 # bash 
