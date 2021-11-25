@@ -11,13 +11,15 @@
 - sudo (administratörrättigheter) 
 - nano (textredigerare/ anteckningar)
 - which
-- whoami
+- whoami (visar information om användaren)
 - id
 - apt
 - top , visar en lista över Linux processer. 
 - ps
 - kill , dödar en process.
 - cp , kopierar fil eller katalog
+- echo , Skriver ut (ekot) en sträng av text i terminalfönstret.
+- history
 
 
 # bash 
@@ -26,3 +28,4 @@ Vi kan navigera i bash med piltangenterna.
 - control+a (^A) flyttar markören till början av kommandoraden.
 - control+e (^E) flyttar markören till slutet av kommandoraden.
 - control+w (^W) suddar ut ordet före markören. 
+- control+c (^C) avslutar ett program.
