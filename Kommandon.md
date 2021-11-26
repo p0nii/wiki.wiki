@@ -21,6 +21,9 @@
 - echo , Skriver ut (ekot) en sträng av text i terminalfönstret.
 - history
 
+## Roliga saker
+- apt install cowsay (få upp en kossa i terminalen :) ) echo | cowsay
+
 
 # bash 
 Vi kan navigera i bash med piltangenterna.
