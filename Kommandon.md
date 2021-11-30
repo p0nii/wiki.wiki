@@ -35,7 +35,7 @@ Vi kan navigera i bash med piltangenterna.
 
 # Git
 - git init (skapar en repository i mappen du står i på din dator)
-- git add (lägger till filen till repositoryn)
+- git add (lägger till filer)
 - git rm (ta bort filer) 
 - git commit eller git commit -m
 - git status (visar filer som ändrats) 
