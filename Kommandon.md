@@ -33,6 +33,16 @@ Vi kan navigera i bash med piltangenterna.
 - control+w (^W) suddar ut ordet före markören. 
 - control+c (^C) avslutar ett program.
 
+# Git
+- git init (skapar en repository i mappen du står i på din dator)
+- git add (lägger till filen till repositoryn)
+- git rm (ta bort filer) 
+- git commit eller git commit -m
+- git status (visar filer som ändrats) 
+- git log (visar alla commits och ID)
+- git show
+- git push (slutlig uppladdning till repository) 
+
 # Docker
 - docker rmi (remove image) 
 - docker run <image> --> container
