@@ -4,7 +4,13 @@
 Docker är en teknik, eller en plattform med öppen källkod. Vi kan använda det för att köra andra operativsystem på våran dator. 
 Docker kallar en sådan samling av operativsystem för en ''image'' som körs i en ''container'', vi kan till exempel starta upp en container som bygger på en image med Linux, vi kan använda det utan att behöva installera dessa programvaror på våran egen dator.
 
-# GitHub
+# Git
+Git är ett versionskontrollsystem som låter dig hantera och hålla reda på din källkodshistorik.
+
+## Github
+Github är en molnbaserad värdtjänst som låter dig hantera Git-arkiv, Github är utformad för att kunna hjälpa dig hantera Git-arkiv bättre.
+
+Skillnaden mellan Git och Github är att git är en lokal VCS-programvara som gör det möjligt för utvecklare att spara ögonblicksbilder av sina projekt. Github är en webbaserad plattform som innehåller gits versionskontrollfunktioner så att det kan användas tillsammans.
 
 # Linux
 Linux är ett operativsystem som består av fri programvara. 
