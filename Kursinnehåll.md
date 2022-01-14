@@ -48,6 +48,7 @@ UI står för user interface, allt som användare aktivt interagerar med när de
 CLI står för Command Line Interface. Detta är ett gränssnitt där användaren kan interagera med operativsystemet för att utföra vissa uppgifter, inte med ett grafiskt typsnitt utan genom att ange några kommandon. 
 
 # JSON
+(JavaScript Object notation), är ett textbaserat format som används för att utbyta data. Formatet är utformat för att fungera ihop med JavaScript, men idag kan nästan alla programspråk skapa och läsa JSON-kod.
 
 # API
 
