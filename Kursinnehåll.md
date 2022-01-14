@@ -47,6 +47,16 @@ UI står för user interface, allt som användare aktivt interagerar med när de
 # CLI
 CLI står för Command Line Interface. Detta är ett gränssnitt där användaren kan interagera med operativsystemet för att utföra vissa uppgifter, inte med ett grafiskt typsnitt utan genom att ange några kommandon. 
 
+# JSON
+
+# API
+
+# HTTP
+
+## HTTP metoder
+
+## HTTP statuskoder
+
 
 
 
